@@ -1,0 +1,672 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const pillars = [
+  {
+    icon: 'M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v9',
+    title: 'Architecture',
+    titleZh: '架构',
+    desc: '以系统架构思维拆解 AI 落地路径，构建可扩展、可演进的企业级 AI 能力基座。'
+  },
+  {
+    icon: 'M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z',
+    title: 'Research',
+    titleZh: '研究',
+    desc: '追踪前沿 AI 研究范式与产业落地案例，将学术洞察转化为商业决策依据。'
+  },
+  {
+    icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z',
+    title: 'Consulting',
+    titleZh: '咨询',
+    desc: '为企业与机构提供 AI 战略定位、组织变革、场景选型与实施路线图咨询。'
+  },
+  {
+    icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+    title: 'Horizon',
+    titleZh: '前瞻',
+    desc: '洞察技术趋势与商业边界，布局下一代 AI 机遇，跨越已知与未知的鸿沟。'
+  }
+];
+
+const socialOverseas = [
+  { name: 'Gmail', handle: 'aibes.arch@gmail.com', href: 'mailto:aibes.arch@gmail.com' },
+  { name: 'LinkedIn', handle: '@aibes', href: '#' },
+  { name: 'GitHub', handle: '@aibes-arch', href: 'https://github.com/aibes-arch' },
+  { name: 'X', handle: '@aibes_arch', href: '#' },
+  { name: 'YouTube', handle: '@aibes', href: '#' }
+];
+
+const socialDomestic = [
+  { name: '微信号', handle: 'aibes_arch', href: '#' },
+  { name: '公众号', handle: '艾博晟', href: '#' },
+  { name: '知乎', handle: '@aibes', href: '#' },
+  { name: '知识星球', handle: '艾博晟', href: '#' },
+  { name: '视频号', handle: '艾博晟', href: '#' },
+  { name: '抖音', handle: '@aibes', href: '#' },
+  { name: '小红书', handle: '@aibes_arch', href: '#' },
+  { name: '微博', handle: '@aibes_arch', href: '#' },
+  { name: '哔哩哔哩', handle: '@aibes_arch', href: '#' }
+];
+---
+
+<Layout title="艾博晟 AIBES — AI 商业赋能战略">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">AIBES</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#pillars">四大方向</a>
+        <a href="#connect">连接</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        AI Business Enablement Strategy
+      </div>
+      <h1 class="hero-title">
+        <span class="brand-cn">艾博晟</span>
+        <span class="brand-en">AIBES</span>
+      </h1>
+      <p class="hero-lead">
+        专注 AI 商业赋能战略，以架构、研究、咨询与前瞻视野，<br class="hide-sm" />
+        帮助组织在智能时代建立可持续的竞争优势。
+      </p>
+      <div class="hero-meta">
+        <a href="https://aibes.cn" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          访问官网 aibes.cn
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+        </a>
+        <a href="#connect" class="btn-secondary">联系我</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-card profile-card">
+          <div class="profile-avatar">
+            <span class="avatar-letter">崔</span>
+          </div>
+          <h2 class="profile-name">崔驰坤</h2>
+          <p class="profile-name-en">Cui, Richard Chikun</p>
+          <p class="profile-role">AIBES 创始人 · AI 商业赋能战略顾问</p>
+        </div>
+        <div class="about-card story-card">
+          <h2 class="section-title">关于艾博晟</h2>
+          <p class="section-subtitle">
+            艾博晟咨询（AIBES）聚焦人工智能在企业与产业中的价值转化。我们相信，AI 的价值不仅在于技术本身，更在于战略定位、组织协同与长期架构能力的建设。
+          </p>
+          <p class="section-subtitle" style="margin-top: 1rem;">
+            全平台 ID：<span class="highlight">aibes</span> / <span class="highlight">aibes.arch</span> / <span class="highlight">aibes_arch</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pillars -->
+  <section id="pillars" class="section pillars">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">四大战略方向</h2>
+        <p class="section-subtitle">从当下架构到未来边界，AIBES 以四个维度构建 AI 商业赋能的完整方法论。</p>
+      </div>
+      <div class="pillars-grid">
+        {pillars.map((p, idx) => (
+          <article class="pillar-card" style={`--delay: ${idx * 100}ms`}>
+            <div class="pillar-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d={p.icon} />
+              </svg>
+            </div>
+            <h3 class="pillar-title">{p.title}<span class="pillar-title-zh">{p.titleZh}</span></h3>
+            <p class="pillar-desc">{p.desc}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect -->
+  <section id="connect" class="section connect">
+    <div class="container">
+      <div class="section-header centered">
+        <h2 class="section-title">连接艾博晟</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">无论身处哪个平台，欢迎关注与交流。</p>
+      </div>
+
+      <div class="connect-grid">
+        <div class="connect-card">
+          <h3 class="connect-heading">
+            <span class="connect-dot overseas"></span>
+            海外社交媒体
+          </h3>
+          <ul class="connect-list">
+            {socialOverseas.map(s => (
+              <li>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" class="connect-link">
+                  <span class="connect-name">{s.name}</span>
+                  <span class="connect-handle">{s.handle}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="connect-card">
+          <h3 class="connect-heading">
+            <span class="connect-dot domestic"></span>
+            国内社交媒体
+          </h3>
+          <ul class="connect-list">
+            {socialDomestic.map(s => (
+              <li>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" class="connect-link">
+                  <span class="connect-name">{s.name}</span>
+                  <span class="connect-handle">{s.handle}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">A</span>
+        <div>
+          <strong>艾博晟 AIBES</strong>
+          <p>AI Business Enablement Strategy</p>
+        </div>
+      </div>
+      <p class="footer-copy">© {new Date().getFullYear()} 艾博晟咨询. All rights reserved.</p>
+    </div>
+  </footer>
+</Layout>
+
+<style>
+  /* Header */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(12px);
+    background: rgba(11, 11, 15, 0.8);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    color: white;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .main-nav {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .main-nav a {
+    color: var(--color-text-muted);
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .main-nav a:hover {
+    color: var(--color-text);
+  }
+
+  @media (max-width: 640px) {
+    .main-nav {
+      display: none;
+    }
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    padding: 8rem 0 6rem;
+    overflow: hidden;
+  }
+
+  .hero-glow {
+    position: absolute;
+    top: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(146, 20, 224, 0.22) 0%, rgba(120, 87, 54, 0.08) 45%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    text-align: center;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    background: rgba(146, 20, 224, 0.1);
+    border: 1px solid var(--color-border);
+    color: var(--color-primary-light);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+
+  .pulse {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+  }
+
+  .hero-title {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .brand-cn {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    background: linear-gradient(135deg, #fff 0%, var(--color-primary-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .brand-en {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--color-secondary-light);
+  }
+
+  .hero-lead {
+    color: var(--color-text-muted);
+    font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.75rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: white;
+    box-shadow: 0 4px 24px rgba(146, 20, 224, 0.35);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(146, 20, 224, 0.45);
+  }
+
+  .btn-secondary {
+    background: var(--color-surface-elevated);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--color-primary);
+  }
+
+  @media (max-width: 640px) {
+    .hide-sm {
+      display: none;
+    }
+  }
+
+  /* Sections */
+  .section {
+    padding: 5rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 3rem;
+  }
+
+  .section-header.centered {
+    text-align: center;
+  }
+
+  /* About */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 2rem;
+    align-items: stretch;
+  }
+
+  .about-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+  }
+
+  .profile-card {
+    text-align: center;
+  }
+
+  .profile-avatar {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 1.25rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    display: grid;
+    place-items: center;
+  }
+
+  .avatar-letter {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+  }
+
+  .profile-name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+
+  .profile-name-en {
+    color: var(--color-secondary-light);
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }
+
+  .profile-role {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+  }
+
+  .story-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .highlight {
+    color: var(--color-primary-light);
+    font-weight: 500;
+  }
+
+  @media (max-width: 900px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Pillars */
+  .pillars {
+    background: linear-gradient(180deg, var(--color-bg) 0%, rgba(146, 20, 224, 0.04) 50%, var(--color-bg) 100%);
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .pillar-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    animation: fadeUp 0.6s ease-out both;
+    animation-delay: var(--delay);
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(146, 20, 224, 0.5);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .pillar-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-sm);
+    background: rgba(146, 20, 224, 0.1);
+    color: var(--color-primary-light);
+    display: grid;
+    place-items: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .pillar-title {
+    font-family: 'Outfit', 'Noto Sans SC', sans-serif;
+    font-size: 1.375rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .pillar-title-zh {
+    font-size: 0.875rem;
+    color: var(--color-secondary-light);
+    font-weight: 500;
+  }
+
+  .pillar-desc {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .pillars-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .pillars-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Connect */
+  .connect-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .connect-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+  }
+
+  .connect-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+
+  .connect-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+
+  .connect-dot.overseas {
+    background: var(--color-primary);
+    box-shadow: 0 0 12px var(--color-primary);
+  }
+
+  .connect-dot.domestic {
+    background: var(--color-secondary);
+    box-shadow: 0 0 12px var(--color-secondary);
+  }
+
+  .connect-list {
+    list-style: none;
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .connect-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.875rem 1rem;
+    border-radius: var(--radius-sm);
+    background: var(--color-surface-elevated);
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .connect-link:hover {
+    background: rgba(146, 20, 224, 0.12);
+    transform: translateX(4px);
+  }
+
+  .connect-name {
+    font-weight: 500;
+  }
+
+  .connect-handle {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    font-family: 'Outfit', monospace;
+  }
+
+  @media (max-width: 900px) {
+    .connect-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Footer */
+  .site-footer {
+    border-top: 1px solid var(--color-border);
+    padding: 2.5rem 0;
+    background: var(--color-surface);
+  }
+
+  .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+  }
+
+  .footer-brand strong {
+    display: block;
+    font-size: 1rem;
+  }
+
+  .footer-brand p {
+    color: var(--color-text-muted);
+    font-size: 0.8125rem;
+  }
+
+  .footer-copy {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 640px) {
+    .footer-inner {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>
